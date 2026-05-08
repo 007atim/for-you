@@ -1,0 +1,174 @@
+body {
+    margin: 0;
+    padding: 0;
+
+    background: radial-gradient(circle, #ffb6c1, #ff69b4);
+
+    font-family: Arial, sans-serif;
+
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    scroll-behavior: smooth;
+
+    color: white;
+}
+
+.container {
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+h1 {
+    font-size: 3em;
+
+    text-shadow:
+        0 0 10px white,
+        0 0 20px pink,
+        0 0 40px hotpink;
+}
+
+.music-text {
+    font-size: 0.9em;
+    opacity: 0.8;
+    margin-top: 10px;
+}
+
+#musicControl {
+    font-size: 2em;
+    cursor: pointer;
+
+    margin-top: 10px;
+
+    transition: 0.3s;
+
+    animation: pulse 2s infinite;
+}
+
+#musicControl:hover {
+    transform: scale(1.2);
+
+    text-shadow:
+        0 0 10px white,
+        0 0 20px pink;
+}
+
+.poetry {
+    margin-top: 40px;
+
+    width: 70%;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.1);
+
+    backdrop-filter: blur(10px);
+
+    box-shadow:
+        0 0 20px rgba(255,255,255,0.2);
+
+    font-family: 'Dancing Script', cursive;
+
+    font-size: 2em;
+
+    text-shadow:
+        0 0 10px rgba(255,255,255,0.5);
+}
+
+.poetry p {
+    margin-bottom: 30px;
+
+    text-align: center;
+
+    line-height: 1.8;
+}
+
+.floating {
+    position: fixed;
+
+    pointer-events: auto;
+
+    cursor: pointer;
+
+    user-select: none;
+
+    z-index: 999;
+
+    will-change: transform;
+
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow:
+            0 0 5px white,
+            0 0 10px pink;
+    }
+
+    to {
+        text-shadow:
+            0 0 20px white,
+            0 0 40px hotpink;
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+.intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.music-text {
+    font-size: 1.1em;
+
+    margin-top: 10px;
+
+    opacity: 0.95;
+
+    text-shadow:
+        0 0 10px rgba(255,255,255,0.6),
+        0 0 20px pink;
+
+    line-height: 1.6;
+}
+
+.signature {
+    display: block;
+
+    width: 100%;
+
+    text-align: right !important;
+
+    padding-right: 20px;
+
+    margin-top: 70px;
+
+    font-size: 1.4em;
+
+    line-height: 1.6;
+
+    opacity: 0.95;
+
+    text-shadow:
+        0 0 10px rgba(255,255,255,0.5),
+        0 0 20px pink;
+}
